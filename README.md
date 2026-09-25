@@ -2,7 +2,7 @@
 
 Code and trained weights for **"Generative respiratory-motion augmentation for
 cross-domain lung CT registration"** (V. Jaouen, V. Bourbonne, F. Lucia,
-Y.-H. Cao, P.-H. Conze, D. Visvikis; IEEE TRPMS, submitted).
+Y.-H. Cao, P.-H. Conze, D. Visvikis; under review).
 
 The repository reproduces the training, evaluation and analysis of the paper's
 2x2 study: two training objectives (supervised field regression and
@@ -176,13 +176,14 @@ python -m scripts.dynagan_dial        # amplitude dial diagnostic (Fig. 7c)
 
 ## Citation
 
-If you use this code, please cite the paper and the DynaGAN reference:
+If you use this code, please cite the paper (currently under review; reference
+to be updated upon acceptance) and the DynaGAN reference:
 
 ```
 @article{jaouen2026generative,
   title={Generative respiratory-motion augmentation for cross-domain lung CT registration},
   author={Jaouen, V. and Bourbonne, V. and Lucia, F. and Cao, Y.-H. and Conze, P.-H. and Visvikis, D.},
-  journal={IEEE Transactions on Radiation and Plasma Medical Sciences},
+  note={Submitted for publication},
   year={2026}
 }
 @article{cao2024ctmotion,

@@ -1,5 +1,6 @@
 """Measure the DynaGAN amplitude dial: mean |D| (128^3-grid voxels) vs requested
-amplitude alpha, averaged over the prepared NLST inputs. Used for TRPMS Fig. 7(c).
+amplitude alpha, averaged over the prepared NLST inputs. Used for Fig. 7(c)
+of the paper.
 
 The generator is the pretrained DynaGAN model (Cao et al.), loaded exactly as in
 scripts/dynagan_pipeline.py stage_generate.

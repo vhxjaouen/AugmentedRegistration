@@ -1,6 +1,6 @@
-"""Generate the TRPMS journal figures (lung illustrations + result plots).
+"""Generate the paper figures (lung illustrations + result plots).
 
-Outputs (PDF) into ARTICLES_EN_ECRITURE/TRPMS/figures/:
+Outputs (PDF) into $AUGREG_OUT/figures/ (see scripts/config.py):
   fig_anatomy.pdf      lung anatomy and motion (4DCT case 8): coronal
                        inspiration/expiration + displacement magnitude
   fig_mechanisms.pdf   real-lung examples of both synthesis mechanisms, on a
