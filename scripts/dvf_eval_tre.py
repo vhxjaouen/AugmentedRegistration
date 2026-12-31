@@ -43,7 +43,6 @@ from monai.networks.nets import VoxelMorph, VoxelMorphUNet
 from scipy.ndimage import map_coordinates
 
 from scripts.diff_model_setting import setup_logging
-from scripts.config import NLST, NLST_KEYPOINTS
 
 
 def build_lapirn(inshape, device, depth: int = 3):
@@ -93,6 +92,11 @@ def build_lapirn(inshape, device, depth: int = 3):
 def build_model(arch: str, channels, knot_spacing: int, inshape, device, depth: int = 3):
     if arch == "lapirn":
         return build_lapirn(inshape, device, depth)
+    if arch == "transmorph":
+        from scripts.transmorph import TransMorph3D
+        embed_dim = int(channels[0]) if isinstance(channels, (list, tuple)) and len(channels) == 1 else 48
+        model = TransMorph3D(in_channels=2, embed_dim=embed_dim, use_checkpoint=False)
+        return model.to(device).eval()
     if arch == "knots_full":
 
         class KnotNet(torch.nn.Module):
@@ -138,7 +142,7 @@ def build_model(arch: str, channels, knot_spacing: int, inshape, device, depth: 
 @torch.no_grad()
 def predict_field(model, moving, fixed, factor, device, arch: str) -> np.ndarray:
     """moving/fixed: full-res windowed volumes. Returns u in FULL-RES voxel units, (X,Y,Z,3)."""
-    if arch in ("knots_full", "lapirn"):
+    if arch in ("knots_full", "lapirn", "transmorph"):
         m = torch.from_numpy(moving[None, None]).to(device)
         f = torch.from_numpy(fixed[None, None]).to(device)
         u_full = model(m, f).squeeze(0).cpu().numpy().transpose(1, 2, 3, 0)
@@ -179,8 +183,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="TRE evaluation of a registration checkpoint.")
     parser.add_argument("--checkpoint", type=str, required=True)
     parser.add_argument("--splits", type=str, default="./data/dvf_pairs/splits_tre.json")
-    parser.add_argument("--keypoint_dir", type=str, default=str(NLST_KEYPOINTS))
-    parser.add_argument("--training_dir", type=str, default=str(NLST))
+    parser.add_argument("--keypoint_dir", type=str, default="data/NLST_keypoints")
+    parser.add_argument("--training_dir", type=str, default="data/NLST")
     parser.add_argument("--channels", type=int, nargs="+", default=[16, 32, 32, 32])
     parser.add_argument("--resample_factor", type=float, default=0.5)
     parser.add_argument("--limit", type=int, default=None)

@@ -32,7 +32,7 @@ from skimage import filters
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scripts.diff_model_setting import setup_logging  # noqa: E402
-from scripts.dvf_create_training_data import compute_folding_rate
+from scripts.grid_utils import compute_folding_rate
 from scripts.config import NLST, DYNAGAN  # noqa: E402
 
 SRC = str(NLST)

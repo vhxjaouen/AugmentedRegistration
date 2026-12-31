@@ -42,7 +42,33 @@ from scipy.ndimage import map_coordinates
 from torch.amp import GradScaler, autocast
 
 from scripts.diff_model_setting import setup_logging
-from scripts.config import NLST
+
+
+class SafeLNCC3D(torch.nn.Module):
+    """Numerically safe 3D Local Normalized Cross-Correlation loss (3x3x3 rectangular window),
+    mathematically identical to MONAI's LocalNormalizedCrossCorrelationLoss(spatial_dims=3)
+    but clamping local variances >= 0 and squared correlation to [0, 1] so flat background
+    patches can never trigger float-cancellation blow-ups (ncc = -27 / -31)."""
+
+    def __init__(self, win: int = 3, eps: float = 1e-5):
+        super().__init__()
+        self.win = win
+        self.eps = eps
+
+    def forward(self, pred: torch.Tensor, target: torch.Tensor) -> torch.Tensor:
+        w = self.win
+        pad = w // 2
+        I, J = pred.float(), target.float()
+        I_mean = F.avg_pool3d(I, w, stride=1, padding=pad)
+        J_mean = F.avg_pool3d(J, w, stride=1, padding=pad)
+        I2_mean = F.avg_pool3d(I * I, w, stride=1, padding=pad)
+        J2_mean = F.avg_pool3d(J * J, w, stride=1, padding=pad)
+        IJ_mean = F.avg_pool3d(I * J, w, stride=1, padding=pad)
+        cross = IJ_mean - I_mean * J_mean
+        I_var = (I2_mean - I_mean * I_mean).clamp_min(0.0)
+        J_var = (J2_mean - J_mean * J_mean).clamp_min(0.0)
+        cc = (cross * cross) / (I_var * J_var + self.eps)
+        return -cc.clamp(0.0, 1.0).mean()
 
 
 class PairDataset(torch.utils.data.Dataset):
@@ -349,7 +375,7 @@ def run_lapirn(args, train_items, val_items, device, logger):
                 ds[i]
         logger.info(f"RAM cache built in {time.time() - t0:.0f}s")
 
-    ncc_loss = LocalNormalizedCrossCorrelationLoss(spatial_dims=3)
+    ncc_loss = SafeLNCC3D(win=getattr(args, "ncc_win", 3), eps=1e-5)
     if args.dvf_loss == "cosine":
         dvf_loss = CosineFieldLoss()
     elif args.dvf_loss == "charbonnier":
@@ -611,10 +637,132 @@ def run_lapirn(args, train_items, val_items, device, logger):
     logger.info(f"lapirn training done. best val dvf_err {best_val:.4f} mm -> {args.output}")
 
 
+def run_transmorph(args, train_items, val_items, device, logger):
+    """Iteration-based 3D TransMorph training (matched protocol to run_lapirn):
+    unconditional milestone saves every --val_iters, fp32 L1/LNCC + L2 losses,
+    warm-start via --init_lapirn_from (reused for generic init checkpoint)."""
+    import time
+    from torch.utils.data import DataLoader
+    from scripts.transmorph import TransMorph3D
+
+    imgshape = tuple(int(s) for s in args.imgshape.split(","))
+    embed_dim = int(args.channels[0]) if len(args.channels) == 1 else 48
+    logger.info(f"transmorph imgshape {imgshape} embed_dim {embed_dim}")
+    train_ds = PairDataset(args.data_mode, train_items, args.resample_factor, args.limit_train, args.augment, args.ram_cache)
+    val_ds = PairDataset("pseudo", val_items, args.resample_factor, ram_cache=args.ram_cache)
+    train_loader = DataLoader(
+        train_ds,
+        batch_size=args.batch_size,
+        shuffle=True,
+        num_workers=args.num_workers,
+        pin_memory=args.num_workers > 0,
+        persistent_workers=args.num_workers > 0,
+    )
+    val_loader = DataLoader(val_ds, batch_size=1, num_workers=2)
+    if args.ram_cache:
+        t0 = time.time()
+        for ds in [train_ds, val_ds]:
+            for i in range(len(ds)):
+                ds[i]
+        logger.info(f"RAM cache built in {time.time() - t0:.0f}s")
+
+    model = TransMorph3D(in_channels=2, embed_dim=embed_dim, use_checkpoint=True).to(device)
+    if args.init_lapirn_from:
+        ckpt = torch.load(args.init_lapirn_from, map_location="cpu", weights_only=False)
+        model.load_state_dict(ckpt["model_state_dict"], strict=True)
+        logger.info(f"resuming transmorph from {args.init_lapirn_from}")
+
+    ncc_loss = SafeLNCC3D(win=getattr(args, "ncc_win", 3), eps=1e-5)
+    if args.dvf_loss == "cosine":
+        dvf_loss = CosineFieldLoss()
+    elif args.dvf_loss == "charbonnier":
+        dvf_loss = CharbonnierLoss(eps=1.0)
+    else:
+        dvf_loss = torch.nn.L1Loss()
+    tv_loss = L2GradientLoss() if args.tv_type == "l2" else IsotropicTVLoss(grid_spacing=1, csqrt=args.tv_csqrt, pool=False)
+    warp_layer = Warp().to(device)
+    optimizer = torch.optim.Adam(model.parameters(), lr=args.lr)
+    scaler = torch.amp.GradScaler("cuda", enabled=args.amp)
+
+    stage_iters = [int(s) for s in args.stage_iters.split(",")]
+    n_iters = stage_iters[-1]
+    logger.info(f"transmorph training: {n_iters} iterations | dvf_weight={args.dvf_weight} ncc_weight={args.ncc_weight} tv_weight={args.tv_weight}")
+
+    best_val = float("inf")
+    it = 0
+    t0 = time.time()
+    model.train()
+    while it < n_iters:
+        for batch in train_loader:
+            moving = batch["moving"].to(device)
+            fixed = batch["fixed"].to(device)
+            dvf_gt = batch["dvf"].to(device)
+            optimizer.zero_grad(set_to_none=True)
+            with torch.autocast("cuda", enabled=args.amp):
+                u_pred = model(moving, fixed)
+            u_pred = u_pred.float()
+            loss = torch.tensor(0.0, device=device)
+            if args.ncc_weight > 0:
+                warped = warp_layer(moving, u_pred)
+                loss = loss + args.ncc_weight * ncc_loss(warped, fixed)
+            if args.dvf_weight > 0:
+                loss = loss + args.dvf_weight * dvf_loss(u_pred, dvf_gt)
+            if args.tv_weight > 0:
+                loss = loss + args.tv_weight * tv_loss(u_pred)
+            scaler.scale(loss).backward()
+            scaler.unscale_(optimizer)
+            torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
+            scaler.step(optimizer)
+            scaler.update()
+            it += 1
+            if it % args.val_iters == 0 or it >= n_iters:
+                break
+        if it % args.val_iters == 0 or it >= n_iters:
+            model.eval()
+            val_metrics = {"ncc": 0.0, "dvf_err_mm": 0.0}
+            spacing_mm = getattr(val_ds, "spacing_mm", 1.5)
+            with torch.no_grad():
+                for batch in val_loader:
+                    moving = batch["moving"].to(device)
+                    fixed = batch["fixed"].to(device)
+                    dvf_gt = batch["dvf"].to(device)
+                    u_pred = model(moving, fixed).float()
+                    warped = warp_layer(moving, u_pred)
+                    val_metrics["ncc"] += ncc_loss(warped, fixed).item()
+                    val_metrics["dvf_err_mm"] += (u_pred - dvf_gt).abs().mean().item() * spacing_mm
+            for k in val_metrics:
+                val_metrics[k] /= max(len(val_loader), 1)
+            logger.info(f"transmorph val @{it} ({time.time()-t0:.0f}s): { ({k: round(v, 4) for k, v in val_metrics.items()}) }")
+            total = args.total_base + it
+            ms_path = args.output.replace(".pt", f"_it{total}.pt")
+            payload = {
+                "epoch": 2,
+                "model_state_dict": model.state_dict(),
+                "optimizer_state_dict": optimizer.state_dict(),
+                "scaler_state_dict": scaler.state_dict(),
+                "it": it,
+                "total_iters": total,
+                "arch": "transmorph",
+                "channels": [embed_dim],
+                "knot_spacing": args.knot_spacing,
+                "resample_factor": 1.0,
+                "imgshape": args.imgshape,
+                "args": vars(args),
+            }
+            torch.save(payload, ms_path)
+            score = val_metrics["dvf_err_mm"] if args.dvf_weight > 0 else val_metrics["ncc"]
+            if score < best_val:
+                best_val = score
+                torch.save({k: v for k, v in payload.items() if "optimizer" not in k and "scaler" not in k}, args.output)
+            model.train()
+            t0 = time.time()
+    logger.info(f"transmorph training done. best val {best_val:.4f} -> {args.output}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Train VoxelMorph registration with optional DVF supervision.")
     parser.add_argument("--data_mode", type=str, default="pseudo", choices=["pseudo", "synthetic"])
-    parser.add_argument("--pseudo_dir", type=str, default=str(NLST))
+    parser.add_argument("--pseudo_dir", type=str, default="data/NLST")
     parser.add_argument("--exclude", type=str, default="0266,0288")
     parser.add_argument("--num_val", type=int, default=10)
     parser.add_argument(
@@ -627,9 +775,10 @@ def main() -> None:
         "--arch",
         type=str,
         default="knots_full",
-        choices=["dense", "knots_full", "lapirn"],
+        choices=["dense", "knots_full", "lapirn", "transmorph"],
         help="dense: VoxelMorph dense field @0.5 res; knots_full: FFD knot head @full res; "
-        "lapirn: conditional Laplacian-pyramid network (staged training)",
+        "lapirn: conditional Laplacian-pyramid network (staged training); "
+        "transmorph: 3D Swin-Transformer registration network (Chen et al. 2022)",
     )
     parser.add_argument("--stage_iters", type=str, default="2000,4000,10000", help="Iterations per LapIRN pyramid stage.")
     parser.add_argument("--val_iters", type=int, default=2000, help="Validation interval in LapIRN iterations.")
@@ -645,6 +794,7 @@ def main() -> None:
     parser.add_argument("--knot_spacing", type=int, default=8, help="Knot spacing in working voxels (knots_full).")
     parser.add_argument("--channels", type=int, nargs="+", default=[16, 32, 32, 32])
     parser.add_argument("--ncc_weight", type=float, default=1.0)
+    parser.add_argument("--ncc_win", type=int, default=3, help="Local NCC window size (voxels; must be odd, e.g. 3 or 5).")
     parser.add_argument("--dvf_weight", type=float, default=1.0, help="0 = unsupervised NCC-only baseline")
     parser.add_argument("--dvf_loss", type=str, default="l1", choices=["l1", "cosine", "charbonnier"],
                         help="Field-regression loss: l1 = L1(u_pred, u_gt); cosine = 1 - cos_sim(flat(u_pred), flat(u_gt)).")
@@ -685,8 +835,8 @@ def main() -> None:
     else:
         val_ds = PairDataset(args.data_mode, data_list["validation"], args.resample_factor, ram_cache=args.ram_cache)
     logger.info(f"train {len(train_ds)} / val {len(val_ds)} | mode {args.data_mode} | dvf_weight {args.dvf_weight}")
-    if args.ram_cache and args.arch != "lapirn":
-        # lapirn runs at full resolution and builds its own cache inside run_lapirn;
+    if args.ram_cache and args.arch not in ("lapirn", "transmorph"):
+        # lapirn/transmorph run at full resolution and build their own cache inside their runners;
         # caching here at the (possibly wrong) default resolution is pure waste
         import time
 
@@ -706,9 +856,9 @@ def main() -> None:
     )
     val_loader = torch.utils.data.DataLoader(val_ds, batch_size=1, num_workers=2)
 
-    if args.arch == "lapirn":
+    if args.arch in ("lapirn", "transmorph"):
         if args.resample_factor != 1.0:
-            logger.info("lapirn operates at full resolution; forcing resample_factor=1.0")
+            logger.info(f"{args.arch} operates at full resolution; forcing resample_factor=1.0")
             args.resample_factor = 1.0
             # rebuild datasets at full res
             data_list = build_data_list(args)
@@ -755,7 +905,10 @@ def main() -> None:
                         it[k] = str(p)
                     val_items.append(it)
                 val_ds = PairDataset(args.data_mode, val_items, args.resample_factor, ram_cache=args.ram_cache)
-        run_lapirn(args, data_list["training"], val_ds.items, device, logger)
+        if args.arch == "lapirn":
+            run_lapirn(args, data_list["training"], val_ds.items, device, logger)
+        else:
+            run_transmorph(args, data_list["training"], val_ds.items, device, logger)
         return
 
     example = train_ds[0]
@@ -816,7 +969,7 @@ def main() -> None:
         ).to(device)
         tv_operates_on_knots = False
 
-    ncc_loss = LocalNormalizedCrossCorrelationLoss(spatial_dims=3)
+    ncc_loss = SafeLNCC3D(win=getattr(args, "ncc_win", 3), eps=1e-5)
     if args.dvf_loss == "cosine":
         dvf_loss = CosineFieldLoss()
     elif args.dvf_loss == "charbonnier":

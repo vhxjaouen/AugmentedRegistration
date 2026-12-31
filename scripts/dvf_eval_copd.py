@@ -16,6 +16,7 @@ Modes: identity | model (any dvf_eval_tre-style checkpoint, zero-shot) | field
 
 import argparse
 import json
+import os
 from pathlib import Path
 
 import nibabel as nib
@@ -24,9 +25,8 @@ from scipy.ndimage import map_coordinates, zoom
 
 from scripts.diff_model_setting import setup_logging
 from scripts.dvf_eval_tre import build_model, predict_field
-from scripts.config import COPD
 
-DATA = COPD
+DATA = Path(os.environ.get("DIRLAB_COPD_DIR", "data/dirlab_COPDgene"))
 WORK_SHAPE = (224, 224, 192)
 CASES = [f"copd{i}" for i in range(1, 11)]
 
@@ -93,7 +93,7 @@ def main():
             import torch as th
 
             with th.no_grad():
-                u = predict_field(model, m_w, f_w, 1.0, device, "lapirn")
+                u = predict_field(model, m_w, f_w, 1.0, device, arch)
             disp = np.stack(
                 [map_coordinates(u[..., ax], c["kp_e_w"].T, order=1, mode="nearest") for ax in range(3)],
                 axis=1,

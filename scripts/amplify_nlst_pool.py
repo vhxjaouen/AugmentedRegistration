@@ -37,7 +37,7 @@ from scipy.ndimage import map_coordinates
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scripts.diff_model_setting import setup_logging  # noqa: E402
-from scripts.dvf_create_training_data import compute_folding_rate  # noqa: E402
+from scripts.grid_utils import compute_folding_rate  # noqa: E402
 from scripts.train_dvf_registration import build_data_list
 from scripts.config import NLST  # noqa: E402
 

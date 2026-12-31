@@ -217,5 +217,5 @@
     "NLST_0266",
     "NLST_0288"
   ],
-  "keypoint_dir": "/home/vincent/pCloudDrive/DATASETS/PUBLIC/L2R2023/NLST/keypointsTr"
+  "keypoint_dir": "data/NLST_keypoints"
 }

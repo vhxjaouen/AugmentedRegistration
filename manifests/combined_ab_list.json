@@ -1,0 +1,4802 @@
+{
+ "training": [
+  {
+   "moving": "data/NLST/NLST_0011_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0011_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0011_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0012_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0012_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0012_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0013_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0013_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0013_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0015_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0015_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0015_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0017_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0017_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0017_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0018_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0018_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0018_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0019_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0019_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0019_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0021_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0021_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0021_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0022_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0022_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0022_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0025_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0025_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0025_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0026_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0026_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0026_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0030_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0030_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0030_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0032_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0032_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0032_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0033_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0033_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0033_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0034_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0034_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0034_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0035_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0035_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0035_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0036_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0036_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0036_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0037_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0037_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0037_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0040_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0040_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0040_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0042_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0042_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0042_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0045_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0045_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0045_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0048_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0048_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0048_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0052_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0052_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0052_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0054_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0054_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0054_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0055_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0055_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0055_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0057_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0057_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0057_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0058_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0058_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0058_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0059_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0059_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0059_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0061_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0061_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0061_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0063_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0063_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0063_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0065_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0065_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0065_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0066_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0066_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0066_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0068_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0068_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0068_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0070_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0070_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0070_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0074_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0074_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0074_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0077_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0077_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0077_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0078_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0078_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0078_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0081_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0081_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0081_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0083_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0083_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0083_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0086_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0086_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0086_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0088_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0088_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0088_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0090_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0090_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0090_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0092_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0092_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0092_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0093_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0093_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0093_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0094_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0094_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0094_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0095_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0095_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0095_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0096_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0096_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0096_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0098_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0098_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0098_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0099_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0099_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0099_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0100_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0100_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0100_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0101_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0101_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0101_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0102_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0102_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0102_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0103_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0103_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0103_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0104_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0104_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0104_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0105_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0105_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0105_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0106_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0106_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0106_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0107_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0107_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0107_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0108_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0108_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0108_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0109_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0109_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0109_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0110_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0110_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0110_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0200_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0200_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0200_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0201_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0201_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0201_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0202_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0202_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0202_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0203_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0203_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0203_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0204_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0204_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0204_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0205_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0205_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0205_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0206_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0206_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0206_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0207_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0207_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0207_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0208_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0208_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0208_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0209_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0209_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0209_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0210_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0210_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0210_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0211_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0211_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0211_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0212_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0212_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0212_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0213_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0213_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0213_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0214_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0214_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0214_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0215_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0215_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0215_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0216_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0216_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0216_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0217_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0217_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0217_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0218_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0218_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0218_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0219_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0219_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0219_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0220_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0220_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0220_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0221_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0221_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0221_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0222_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0222_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0222_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0223_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0223_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0223_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0224_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0224_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0224_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0225_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0225_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0225_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0226_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0226_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0226_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0227_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0227_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0227_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0228_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0228_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0228_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0229_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0229_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0229_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0230_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0230_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0230_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0231_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0231_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0231_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0232_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0232_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0232_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0233_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0233_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0233_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0234_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0234_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0234_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0235_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0235_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0235_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0236_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0236_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0236_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0237_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0237_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0237_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0238_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0238_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0238_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0239_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0239_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0239_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0240_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0240_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0240_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0241_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0241_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0241_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0242_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0242_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0242_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0243_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0243_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0243_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0244_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0244_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0244_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0245_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0245_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0245_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0246_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0246_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0246_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0247_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0247_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0247_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0248_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0248_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0248_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0249_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0249_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0249_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0250_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0250_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0250_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0251_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0251_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0251_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0252_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0252_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0252_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0253_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0253_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0253_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0254_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0254_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0254_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0255_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0255_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0255_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0256_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0256_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0256_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0257_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0257_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0257_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0258_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0258_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0258_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0259_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0259_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0259_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0260_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0260_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0260_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0261_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0261_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0261_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0262_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0262_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0262_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0263_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0263_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0263_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0264_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0264_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0264_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0265_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0265_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0265_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0266_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0266_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0266_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0267_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0267_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0267_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0268_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0268_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0268_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0269_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0269_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0269_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0270_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0270_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0270_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0271_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0271_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0271_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0272_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0272_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0272_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0273_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0273_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0273_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0274_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0274_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0274_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0275_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0275_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0275_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0276_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0276_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0276_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0277_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0277_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0277_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0278_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0278_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0278_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0279_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0279_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0279_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0280_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0280_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0280_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0281_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0281_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0281_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0282_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0282_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0282_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0283_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0283_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0283_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0284_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0284_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0284_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0285_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0285_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0285_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0286_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0286_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0286_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0287_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0287_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0287_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0288_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0288_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0288_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0289_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0289_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0289_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0013_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0013_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0013_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0013"
+  },
+  {
+   "moving": "data/NLST/NLST_0021_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0021_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0021_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0021"
+  },
+  {
+   "moving": "data/NLST/NLST_0019_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0019_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0019_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0019"
+  },
+  {
+   "moving": "data/NLST/NLST_0011_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0011_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0011_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0011"
+  },
+  {
+   "moving": "data/NLST/NLST_0015_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0015_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0015_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0015"
+  },
+  {
+   "moving": "data/NLST/NLST_0012_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0012_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0012_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0012"
+  },
+  {
+   "moving": "data/NLST/NLST_0022_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0022_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0022_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0022"
+  },
+  {
+   "moving": "data/NLST/NLST_0026_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0026_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0026_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0026"
+  },
+  {
+   "moving": "data/NLST/NLST_0032_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0032_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0032_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0032"
+  },
+  {
+   "moving": "data/NLST/NLST_0036_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0036_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0036_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0036"
+  },
+  {
+   "moving": "data/NLST/NLST_0037_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0037_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0037_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0037"
+  },
+  {
+   "moving": "data/NLST/NLST_0042_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0042_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0042_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0042"
+  },
+  {
+   "moving": "data/NLST/NLST_0048_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0048_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0048_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0048"
+  },
+  {
+   "moving": "data/NLST/NLST_0054_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0054_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0054_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0054"
+  },
+  {
+   "moving": "data/NLST/NLST_0055_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0055_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0055_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0055"
+  },
+  {
+   "moving": "data/NLST/NLST_0057_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0057_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0057_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0057"
+  },
+  {
+   "moving": "data/NLST/NLST_0058_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0058_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0058_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0058"
+  },
+  {
+   "moving": "data/NLST/NLST_0059_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0059_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0059_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0059"
+  },
+  {
+   "moving": "data/NLST/NLST_0061_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0061_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0061_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0061"
+  },
+  {
+   "moving": "data/NLST/NLST_0063_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0063_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0063_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0063"
+  },
+  {
+   "moving": "data/NLST/NLST_0065_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0065_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0065_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0065"
+  },
+  {
+   "moving": "data/NLST/NLST_0066_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0066_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0066_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0066"
+  },
+  {
+   "moving": "data/NLST/NLST_0068_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0068_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0068_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0068"
+  },
+  {
+   "moving": "data/NLST/NLST_0070_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0070_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0070_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0070"
+  },
+  {
+   "moving": "data/NLST/NLST_0074_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0074_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0074_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0074"
+  },
+  {
+   "moving": "data/NLST/NLST_0077_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0077_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0077_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0077"
+  },
+  {
+   "moving": "data/NLST/NLST_0078_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0078_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0078_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0078"
+  },
+  {
+   "moving": "data/NLST/NLST_0081_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0081_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0081_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0081"
+  },
+  {
+   "moving": "data/NLST/NLST_0083_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0083_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0083_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0083"
+  },
+  {
+   "moving": "data/NLST/NLST_0086_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0086_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0086_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0086"
+  },
+  {
+   "moving": "data/NLST/NLST_0088_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0088_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0088_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0088"
+  },
+  {
+   "moving": "data/NLST/NLST_0092_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0092_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0092_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0092"
+  },
+  {
+   "moving": "data/NLST/NLST_0096_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0096_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0096_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0096"
+  },
+  {
+   "moving": "data/NLST/NLST_0098_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0098_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0098_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0098"
+  },
+  {
+   "moving": "data/NLST/NLST_0099_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0099_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0099_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0099"
+  },
+  {
+   "moving": "data/NLST/NLST_0100_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0100_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0100_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0100"
+  },
+  {
+   "moving": "data/NLST/NLST_0102_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0102_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0102_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0102"
+  },
+  {
+   "moving": "data/NLST/NLST_0101_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0101_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0101_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0101"
+  },
+  {
+   "moving": "data/NLST/NLST_0103_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0103_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0103_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0103"
+  },
+  {
+   "moving": "data/NLST/NLST_0104_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0104_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0104_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0104"
+  },
+  {
+   "moving": "data/NLST/NLST_0105_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0105_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0105_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0105"
+  },
+  {
+   "moving": "data/NLST/NLST_0106_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0106_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0106_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0106"
+  },
+  {
+   "moving": "data/NLST/NLST_0107_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0107_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0107_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0107"
+  },
+  {
+   "moving": "data/NLST/NLST_0200_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0200_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0200_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0200"
+  },
+  {
+   "moving": "data/NLST/NLST_0109_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0109_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0109_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0109"
+  },
+  {
+   "moving": "data/NLST/NLST_0110_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0110_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0110_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0110"
+  },
+  {
+   "moving": "data/NLST/NLST_0202_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0202_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0202_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0202"
+  },
+  {
+   "moving": "data/NLST/NLST_0203_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0203_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0203_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0203"
+  },
+  {
+   "moving": "data/NLST/NLST_0204_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0204_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0204_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0204"
+  },
+  {
+   "moving": "data/NLST/NLST_0205_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0205_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0205_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0205"
+  },
+  {
+   "moving": "data/NLST/NLST_0208_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0208_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0208_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0208"
+  },
+  {
+   "moving": "data/NLST/NLST_0209_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0209_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0209_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0209"
+  },
+  {
+   "moving": "data/NLST/NLST_0210_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0210_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0210_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0210"
+  },
+  {
+   "moving": "data/NLST/NLST_0211_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0211_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0211_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0211"
+  },
+  {
+   "moving": "data/NLST/NLST_0212_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0212_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0212_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0212"
+  },
+  {
+   "moving": "data/NLST/NLST_0213_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0213_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0213_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0213"
+  },
+  {
+   "moving": "data/NLST/NLST_0214_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0214_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0214_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0214"
+  },
+  {
+   "moving": "data/NLST/NLST_0216_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0216_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0216_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0216"
+  },
+  {
+   "moving": "data/NLST/NLST_0218_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0218_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0218_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0218"
+  },
+  {
+   "moving": "data/NLST/NLST_0221_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0221_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0221_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0221"
+  },
+  {
+   "moving": "data/NLST/NLST_0224_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0224_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0224_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0224"
+  },
+  {
+   "moving": "data/NLST/NLST_0225_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0225_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0225_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0225"
+  },
+  {
+   "moving": "data/NLST/NLST_0226_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0226_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0226_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0226"
+  },
+  {
+   "moving": "data/NLST/NLST_0229_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0229_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0229_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0229"
+  },
+  {
+   "moving": "data/NLST/NLST_0231_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0231_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0231_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0231"
+  },
+  {
+   "moving": "data/NLST/NLST_0230_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0230_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0230_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0230"
+  },
+  {
+   "moving": "data/NLST/NLST_0232_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0232_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0232_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0232"
+  },
+  {
+   "moving": "data/NLST/NLST_0233_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0233_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0233_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0233"
+  },
+  {
+   "moving": "data/NLST/NLST_0234_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0234_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0234_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0234"
+  },
+  {
+   "moving": "data/NLST/NLST_0235_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0235_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0235_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0235"
+  },
+  {
+   "moving": "data/NLST/NLST_0236_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0236_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0236_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0236"
+  },
+  {
+   "moving": "data/NLST/NLST_0237_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0237_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0237_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0237"
+  },
+  {
+   "moving": "data/NLST/NLST_0238_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0238_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0238_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0238"
+  },
+  {
+   "moving": "data/NLST/NLST_0240_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0240_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0240_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0240"
+  },
+  {
+   "moving": "data/NLST/NLST_0241_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0241_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0241_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0241"
+  },
+  {
+   "moving": "data/NLST/NLST_0242_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0242_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0242_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0242"
+  },
+  {
+   "moving": "data/NLST/NLST_0243_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0243_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0243_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0243"
+  },
+  {
+   "moving": "data/NLST/NLST_0247_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0247_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0247_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0247"
+  },
+  {
+   "moving": "data/NLST/NLST_0248_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0248_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0248_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0248"
+  },
+  {
+   "moving": "data/NLST/NLST_0250_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0250_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0250_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0250"
+  },
+  {
+   "moving": "data/NLST/NLST_0249_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0249_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0249_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0249"
+  },
+  {
+   "moving": "data/NLST/NLST_0253_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0253_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0253_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0253"
+  },
+  {
+   "moving": "data/NLST/NLST_0254_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0254_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0254_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0254"
+  },
+  {
+   "moving": "data/NLST/NLST_0256_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0256_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0256_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0256"
+  },
+  {
+   "moving": "data/NLST/NLST_0258_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0258_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0258_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0258"
+  },
+  {
+   "moving": "data/NLST/NLST_0259_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0259_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0259_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0259"
+  },
+  {
+   "moving": "data/NLST/NLST_0260_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0260_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0260_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0260"
+  },
+  {
+   "moving": "data/NLST/NLST_0262_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0262_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0262_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0262"
+  },
+  {
+   "moving": "data/NLST/NLST_0264_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0264_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0264_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0264"
+  },
+  {
+   "moving": "data/NLST/NLST_0263_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0263_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0263_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0263"
+  },
+  {
+   "moving": "data/NLST/NLST_0267_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0267_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0267_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0267"
+  },
+  {
+   "moving": "data/NLST/NLST_0268_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0268_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0268_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0268"
+  },
+  {
+   "moving": "data/NLST/NLST_0270_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0270_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0270_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0270"
+  },
+  {
+   "moving": "data/NLST/NLST_0269_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0269_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0269_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0269"
+  },
+  {
+   "moving": "data/NLST/NLST_0271_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0271_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0271_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0271"
+  },
+  {
+   "moving": "data/NLST/NLST_0272_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0272_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0272_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0272"
+  },
+  {
+   "moving": "data/NLST/NLST_0273_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0273_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0273_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0273"
+  },
+  {
+   "moving": "data/NLST/NLST_0274_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0274_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0274_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0274"
+  },
+  {
+   "moving": "data/NLST/NLST_0275_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0275_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0275_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0275"
+  },
+  {
+   "moving": "data/NLST/NLST_0276_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0276_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0276_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0276"
+  },
+  {
+   "moving": "data/NLST/NLST_0277_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0277_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0277_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0277"
+  },
+  {
+   "moving": "data/NLST/NLST_0278_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0278_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0278_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0278"
+  },
+  {
+   "moving": "data/NLST/NLST_0279_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0279_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0279_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0279"
+  },
+  {
+   "moving": "data/NLST/NLST_0280_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0280_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0280_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0280"
+  },
+  {
+   "moving": "data/NLST/NLST_0281_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0281_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0281_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0281"
+  },
+  {
+   "moving": "data/NLST/NLST_0282_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0282_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0282_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0282"
+  },
+  {
+   "moving": "data/NLST/NLST_0283_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0283_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0283_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0283"
+  },
+  {
+   "moving": "data/NLST/NLST_0284_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0284_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0284_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0284"
+  },
+  {
+   "moving": "data/NLST/NLST_0287_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0287_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0287_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0287"
+  },
+  {
+   "moving": "data/NLST/NLST_0285_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0285_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0285_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0285"
+  },
+  {
+   "moving": "data/NLST/NLST_0289_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a1/NLST_0289_ampA1_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0289_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 1.5,
+   "patient": "NLST_0289"
+  },
+  {
+   "moving": "data/NLST/NLST_0019_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0019_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0019_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0019"
+  },
+  {
+   "moving": "data/NLST/NLST_0021_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0021_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0021_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0021"
+  },
+  {
+   "moving": "data/NLST/NLST_0011_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0011_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0011_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0011"
+  },
+  {
+   "moving": "data/NLST/NLST_0012_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0012_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0012_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0012"
+  },
+  {
+   "moving": "data/NLST/NLST_0032_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0032_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0032_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0032"
+  },
+  {
+   "moving": "data/NLST/NLST_0042_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0042_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0042_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0042"
+  },
+  {
+   "moving": "data/NLST/NLST_0036_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0036_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0036_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0036"
+  },
+  {
+   "moving": "data/NLST/NLST_0054_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0054_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0054_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0054"
+  },
+  {
+   "moving": "data/NLST/NLST_0058_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0058_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0058_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0058"
+  },
+  {
+   "moving": "data/NLST/NLST_0055_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0055_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0055_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0055"
+  },
+  {
+   "moving": "data/NLST/NLST_0059_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0059_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0059_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0059"
+  },
+  {
+   "moving": "data/NLST/NLST_0063_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0063_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0063_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0063"
+  },
+  {
+   "moving": "data/NLST/NLST_0066_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0066_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0066_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0066"
+  },
+  {
+   "moving": "data/NLST/NLST_0065_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0065_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0065_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0065"
+  },
+  {
+   "moving": "data/NLST/NLST_0068_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0068_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0068_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0068"
+  },
+  {
+   "moving": "data/NLST/NLST_0070_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0070_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0070_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0070"
+  },
+  {
+   "moving": "data/NLST/NLST_0077_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0077_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0077_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0077"
+  },
+  {
+   "moving": "data/NLST/NLST_0083_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0083_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0083_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0083"
+  },
+  {
+   "moving": "data/NLST/NLST_0086_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0086_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0086_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0086"
+  },
+  {
+   "moving": "data/NLST/NLST_0096_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0096_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0096_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0096"
+  },
+  {
+   "moving": "data/NLST/NLST_0098_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0098_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0098_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0098"
+  },
+  {
+   "moving": "data/NLST/NLST_0099_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0099_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0099_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0099"
+  },
+  {
+   "moving": "data/NLST/NLST_0100_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0100_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0100_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0100"
+  },
+  {
+   "moving": "data/NLST/NLST_0101_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0101_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0101_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0101"
+  },
+  {
+   "moving": "data/NLST/NLST_0103_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0103_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0103_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0103"
+  },
+  {
+   "moving": "data/NLST/NLST_0109_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0109_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0109_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0109"
+  },
+  {
+   "moving": "data/NLST/NLST_0202_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0202_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0202_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0202"
+  },
+  {
+   "moving": "data/NLST/NLST_0204_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0204_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0204_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0204"
+  },
+  {
+   "moving": "data/NLST/NLST_0211_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0211_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0211_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0211"
+  },
+  {
+   "moving": "data/NLST/NLST_0210_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0210_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0210_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0210"
+  },
+  {
+   "moving": "data/NLST/NLST_0213_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0213_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0213_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0213"
+  },
+  {
+   "moving": "data/NLST/NLST_0216_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0216_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0216_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0216"
+  },
+  {
+   "moving": "data/NLST/NLST_0225_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0225_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0225_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0225"
+  },
+  {
+   "moving": "data/NLST/NLST_0226_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0226_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0226_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0226"
+  },
+  {
+   "moving": "data/NLST/NLST_0231_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0231_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0231_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0231"
+  },
+  {
+   "moving": "data/NLST/NLST_0234_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0234_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0234_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0234"
+  },
+  {
+   "moving": "data/NLST/NLST_0233_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0233_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0233_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0233"
+  },
+  {
+   "moving": "data/NLST/NLST_0238_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0238_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0238_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0238"
+  },
+  {
+   "moving": "data/NLST/NLST_0243_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0243_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0243_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0243"
+  },
+  {
+   "moving": "data/NLST/NLST_0242_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0242_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0242_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0242"
+  },
+  {
+   "moving": "data/NLST/NLST_0247_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0247_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0247_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0247"
+  },
+  {
+   "moving": "data/NLST/NLST_0249_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0249_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0249_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0249"
+  },
+  {
+   "moving": "data/NLST/NLST_0248_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0248_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0248_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0248"
+  },
+  {
+   "moving": "data/NLST/NLST_0250_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0250_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0250_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0250"
+  },
+  {
+   "moving": "data/NLST/NLST_0258_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0258_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0258_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0258"
+  },
+  {
+   "moving": "data/NLST/NLST_0260_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0260_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0260_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0260"
+  },
+  {
+   "moving": "data/NLST/NLST_0262_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0262_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0262_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0262"
+  },
+  {
+   "moving": "data/NLST/NLST_0268_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0268_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0268_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0268"
+  },
+  {
+   "moving": "data/NLST/NLST_0270_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0270_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0270_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0270"
+  },
+  {
+   "moving": "data/NLST/NLST_0272_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0272_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0272_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0272"
+  },
+  {
+   "moving": "data/NLST/NLST_0275_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0275_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0275_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0275"
+  },
+  {
+   "moving": "data/NLST/NLST_0277_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0277_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0277_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0277"
+  },
+  {
+   "moving": "data/NLST/NLST_0276_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0276_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0276_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0276"
+  },
+  {
+   "moving": "data/NLST/NLST_0279_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0279_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0279_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0279"
+  },
+  {
+   "moving": "data/NLST/NLST_0281_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0281_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0281_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0281"
+  },
+  {
+   "moving": "data/NLST/NLST_0282_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0282_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0282_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0282"
+  },
+  {
+   "moving": "data/NLST/NLST_0283_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0283_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0283_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0283"
+  },
+  {
+   "moving": "data/NLST/NLST_0284_INSP.nii.gz",
+   "fixed": "data/nlst_amp/a2/NLST_0284_ampA2_fixed.nii.gz",
+   "dvf": "data/NLST/NLST_0284_INSP_DVF.nii.gz",
+   "dvf_in_mm": false,
+   "amplify_alpha": 2.0,
+   "patient": "NLST_0284"
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0011_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0011_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0011_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0011",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0011_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0011_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0011_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0011",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0011_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0011_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0011_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0011",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0012_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0012_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0012_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0012",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0011_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0011_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0011_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0011",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0012_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0012_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0012_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0012",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0012_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0012_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0012_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0012",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0012_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0012_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0012_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0012",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0013_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0013_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0013_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0013",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0013_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0013_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0013_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0013",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0013_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0013_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0013_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0013",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0013_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0013_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0013_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0013",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0019_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0019_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0019_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0019",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0019_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0019_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0019_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0019",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0019_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0019_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0019_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0019",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0019_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0019_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0019_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0019",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0022_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0022_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0022_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0022",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0022_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0022_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0022_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0022",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0022_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0022_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0022_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0022",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0022_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0022_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0022_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0022",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0026_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0026_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0026_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0026",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0026_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0026_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0026_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0026",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0026_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0026_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0026_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0026",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0026_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0026_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0026_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0026",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0032_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0032_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0032_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0032",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0032_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0032_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0032_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0032",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0032_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0032_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0032_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0032",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0032_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0032_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0032_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0032",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0033_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0033_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0033_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0033",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0033_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0033_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0033_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0033",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0033_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0033_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0033_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0033",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0033_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0033_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0033_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0033",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0037_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0037_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0037_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0037",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0037_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0037_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0037_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0037",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0037_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0037_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0037_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0037",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0037_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0037_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0037_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0037",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0048_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0048_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0048_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0048",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0048_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0048_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0048_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0048",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0048_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0048_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0048_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0048",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0048_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0048_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0048_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0048",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0052_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0052_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0052_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0052",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0052_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0052_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0052_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0052",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0052_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0052_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0052_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0052",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0052_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0052_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0052_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0052",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0057_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0057_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0057_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0057",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0057_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0057_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0057_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0057",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0057_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0057_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0057_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0057",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0057_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0057_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0057_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0057",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0059_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0059_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0059_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0059",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0059_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0059_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0059_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0059",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0059_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0059_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0059_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0059",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0059_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0059_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0059_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0059",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0063_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0063_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0063_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0063",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0063_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0063_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0063_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0063",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0063_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0063_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0063_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0063",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0063_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0063_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0063_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0063",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0066_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0066_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0066_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0066",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0066_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0066_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0066_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0066",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0066_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0066_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0066_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0066",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0066_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0066_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0066_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0066",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0070_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0070_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0070_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0070",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0070_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0070_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0070_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0070",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0070_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0070_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0070_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0070",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0070_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0070_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0070_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0070",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0077_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0077_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0077_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0077",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0077_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0077_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0077_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0077",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0077_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0077_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0077_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0077",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0077_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0077_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0077_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0077",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0081_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0081_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0081_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0081",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0081_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0081_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0081_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0081",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0081_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0081_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0081_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0081",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0081_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0081_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0081_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0081",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0086_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0086_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0086_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0086",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0086_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0086_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0086_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0086",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0086_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0086_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0086_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0086",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0086_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0086_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0086_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0086",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0092_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0092_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0092_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0092",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0092_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0092_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0092_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0092",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0092_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0092_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0092_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0092",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0092_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0092_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0092_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0092",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0099_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0099_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0099_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0099",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0099_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0099_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0099_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0099",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0099_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0099_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0099_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0099",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0099_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0099_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0099_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0099",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0103_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0103_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0103_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0103",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0103_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0103_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0103_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0103",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0103_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0103_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0103_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0103",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0103_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0103_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0103_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0103",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0106_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0106_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0106_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0106",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0106_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0106_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0106_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0106",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0106_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0106_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0106_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0106",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0106_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0106_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0106_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0106",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0107_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0107_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0107_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0107",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0107_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0107_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0107_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0107",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0107_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0107_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0107_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0107",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0107_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0107_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0107_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0107",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0202_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0202_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0202_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0202",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0202_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0202_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0202_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0202",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0203_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0203_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0203_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0203",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0203_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0203_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0203_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0203",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0203_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0203_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0203_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0203",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0202_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0202_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0202_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0202",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0202_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0202_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0202_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0202",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0203_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0203_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0203_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0203",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0204_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0204_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0204_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0204",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0204_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0204_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0204_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0204",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0204_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0204_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0204_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0204",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0204_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0204_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0204_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0204",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0208_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0208_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0208_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0208",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0208_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0208_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0208_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0208",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0209_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0209_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0209_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0209",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0208_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0208_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0208_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0208",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0208_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0208_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0208_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0208",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0209_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0209_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0209_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0209",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0209_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0209_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0209_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0209",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0209_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0209_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0209_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0209",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0210_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0210_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0210_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0210",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0210_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0210_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0210_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0210",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0210_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0210_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0210_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0210",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0210_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0210_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0210_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0210",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0212_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0212_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0212_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0212",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0212_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0212_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0212_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0212",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0212_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0212_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0212_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0212",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0212_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0212_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0212_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0212",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0216_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0216_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0216_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0216",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0216_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0216_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0216_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0216",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0216_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0216_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0216_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0216",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0216_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0216_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0216_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0216",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0220_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0220_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0220_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0220",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0220_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0220_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0220_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0220",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0220_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0220_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0220_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0220",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0220_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0220_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0220_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0220",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0221_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0221_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0221_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0221",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0221_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0221_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0221_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0221",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0221_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0221_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0221_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0221",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0221_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0221_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0221_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0221",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0225_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0225_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0225_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0225",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0225_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0225_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0225_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0225",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0225_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0225_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0225_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0225",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0225_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0225_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0225_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0225",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0227_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0227_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0227_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0227",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0227_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0227_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0227_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0227",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0227_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0227_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0227_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0227",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0227_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0227_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0227_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0227",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0229_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0229_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0229_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0229",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0229_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0229_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0229_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0229",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0229_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0229_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0229_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0229",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0229_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0229_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0229_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0229",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0230_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0230_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0230_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0230",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0230_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0230_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0230_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0230",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0230_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0230_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0230_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0230",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0230_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0230_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0230_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0230",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0232_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0232_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0232_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0232",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0232_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0232_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0232_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0232",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0232_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0232_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0232_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0232",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0232_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0232_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0232_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0232",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0233_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0233_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0233_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0233",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0233_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0233_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0233_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0233",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0233_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0233_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0233_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0233",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0233_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0233_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0233_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0233",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0235_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0235_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0235_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0235",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0235_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0235_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0235_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0235",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0235_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0235_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0235_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0235",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0235_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0235_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0235_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0235",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0238_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0238_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0238_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0238",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0238_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0238_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0238_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0238",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0238_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0238_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0238_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0238",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0238_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0238_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0238_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0238",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0240_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0240_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0240_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0240",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0240_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0240_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0240_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0240",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0240_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0240_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0240_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0240",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0241_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0241_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0241_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0241",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0240_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0240_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0240_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0240",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0241_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0241_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0241_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0241",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0241_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0241_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0241_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0241",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0241_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0241_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0241_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0241",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0242_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0242_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0242_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0242",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0242_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0242_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0242_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0242",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0242_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0242_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0242_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0242",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0242_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0242_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0242_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0242",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0244_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0244_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0244_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0244",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0244_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0244_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0244_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0244",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0244_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0244_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0244_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0244",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0244_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0244_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0244_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0244",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0247_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0247_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0247_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0247",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0247_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0247_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0247_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0247",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0247_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0247_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0247_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0247",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0247_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0247_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0247_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0247",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0248_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0248_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0248_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0248",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0248_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0248_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0248_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0248",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0248_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0248_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0248_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0248",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0248_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0248_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0248_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0248",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0251_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0251_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0251_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0251",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0251_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0251_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0251_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0251",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0251_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0251_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0251_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0251",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0251_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0251_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0251_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0251",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0254_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0254_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0254_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0254",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0254_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0254_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0254_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0254",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0254_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0254_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0254_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0254",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0254_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0254_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0254_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0254",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0257_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0257_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0257_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0257",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0257_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0257_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0257_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0257",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0257_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0257_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0257_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0257",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0257_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0257_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0257_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0257",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0258_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0258_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0258_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0258",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0258_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0258_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0258_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0258",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0258_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0258_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0258_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0258",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0258_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0258_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0258_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0258",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0262_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0262_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0262_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0262",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0262_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0262_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0262_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0262",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0262_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0262_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0262_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0262",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0262_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0262_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0262_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0262",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0264_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0264_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0264_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0264",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0264_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0264_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0264_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0264",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0264_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0264_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0264_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0264",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0264_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0264_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0264_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0264",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0268_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0268_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0268_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0268",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0268_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0268_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0268_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0268",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0268_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0268_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0268_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0268",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0269_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0269_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0269_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0269",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0269_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0269_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0269_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0269",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0268_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0268_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0268_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0268",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0269_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0269_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0269_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0269",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0269_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0269_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0269_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0269",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0270_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0270_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0270_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0270",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0270_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0270_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0270_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0270",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0270_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0270_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0270_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0270",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0270_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0270_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0270_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0270",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0271_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0271_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0271_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0271",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0271_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0271_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0271_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0271",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0271_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0271_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0271_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0271",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0271_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0271_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0271_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0271",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0272_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0272_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0272_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0272",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0272_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0272_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0272_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0272",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0272_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0272_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0272_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0272",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0273_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0273_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0273_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0273",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0273_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0273_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0273_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0273",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0272_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0272_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0272_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0272",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0273_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0273_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0273_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0273",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0273_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0273_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0273_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0273",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0276_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0276_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0276_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0276",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0276_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0276_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0276_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0276",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0276_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0276_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0276_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0276",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0276_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0276_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0276_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0276",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0277_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0277_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0277_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0277",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0277_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0277_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0277_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0277",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0277_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0277_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0277_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0277",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0277_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0277_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0277_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0277",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0280_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0280_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0280_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0280",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0280_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0280_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0280_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0280",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0280_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0280_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0280_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0280",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0280_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0280_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0280_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0280",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0281_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0281_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0281_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0281",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0281_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0281_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0281_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0281",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0281_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0281_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0281_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0281",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0281_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0281_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0281_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0281",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0282_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0282_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0282_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0282",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0282_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0282_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0282_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0282",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0282_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0282_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0282_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0282",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0283_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0283_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0283_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0283",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0283_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0283_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0283_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0283",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0282_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0282_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0282_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0282",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0283_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0283_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0283_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0283",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0283_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0283_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0283_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0283",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0284_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0284_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0284_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0284",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0284_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0284_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0284_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0284",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0284_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0284_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0284_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0284",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0284_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0284_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0284_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0284",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0286_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0286_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0286_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0286",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0286_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0286_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0286_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0286",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0286_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0286_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0286_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0286",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0286_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0286_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0286_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0286",
+   "alpha": 20.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0289_a10.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0289_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0289_a10.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0289",
+   "alpha": 10.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0289_a15.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0289_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0289_a15.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0289",
+   "alpha": 15.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0289_a5.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0289_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0289_a5.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0289",
+   "alpha": 5.0
+  },
+  {
+   "moving": "data/dynagan/triplets/NLST_0289_a20.0_moving.nii.gz",
+   "fixed": "data/NLST/NLST_0289_EXP.nii.gz",
+   "dvf": "data/dynagan/triplets/NLST_0289_a20.0_label.nii.gz",
+   "dvf_in_mm": false,
+   "dvf_scale": 0.01,
+   "patient": "NLST_0289",
+   "alpha": 20.0
+  }
+ ],
+ "validation": [
+  {
+   "moving": "data/NLST/NLST_0290_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0290_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0290_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0291_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0291_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0291_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0292_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0292_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0292_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0293_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0293_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0293_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0294_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0294_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0294_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0295_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0295_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0295_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0296_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0296_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0296_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0297_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0297_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0297_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0298_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0298_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0298_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  },
+  {
+   "moving": "data/NLST/NLST_0299_INSP.nii.gz",
+   "fixed": "data/NLST/NLST_0299_EXP.nii.gz",
+   "dvf": "data/NLST/NLST_0299_INSP_DVF.nii.gz",
+   "dvf_in_mm": false
+  }
+ ]
+}

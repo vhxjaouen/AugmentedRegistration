@@ -21,6 +21,7 @@ flip-invariant and unaffected).
 
 import argparse
 import json
+import os
 from pathlib import Path
 
 import nibabel as nib
@@ -29,9 +30,8 @@ from scipy.ndimage import map_coordinates, zoom
 
 from scripts.diff_model_setting import setup_logging
 from scripts.dvf_eval_tre import build_model, predict_field
-from scripts.config import D4CT
 
-DATA = D4CT
+DATA = Path(os.environ.get("DIRLAB_4DCT_DIR", "data/dirlab_4DCT"))
 CASES = list(range(1, 11))
 DIMS = {1: (256, 256, 94), 2: (256, 256, 112), 3: (256, 256, 104), 4: (256, 256, 99),
         5: (256, 256, 106), 6: (512, 512, 128), 7: (512, 512, 136), 8: (512, 512, 128),
