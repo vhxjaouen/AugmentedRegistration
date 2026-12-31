@@ -2,10 +2,10 @@
 
 All **56 trained checkpoints** underlying Tables I–VI of the paper are hosted permanently on pCloud to keep this Git repository lightweight.
 
-- **Browse full weights folder:** [pCloud — AugmentedRegistration Models](https://e.pcloud.link/publink/show?code=kZ5os57Z4eNVo3CUnzm9iJDQCrNcRbWhzr2G4IWFjRMaCejmdec5)
+- **Complete checkpoint directory:** [pCloud — AugmentedRegistration Models](https://e.pcloud.link/publink/show?code=kZ5os57Z4eNVo3CUnzm9iJDQCrNcRbWhzr2G4IWFjRMaCejmdec5)
 - **SHA-256 Checksums:** [`SHA256SUMS.txt`](https://e.pcloud.link/publink/show?code=XZqos57ZSCjVpPmPdOFKCtNLdjT6pHGygJ7SpMHn5UgDlKHuxNN7)
 
-## Quick Downloads (Recommended Hero Models)
+## Primary Checkpoints (Single-File Downloads)
 
 | File | Architecture & Protocol | Arm | 4DCT 3-pass (med / mean / p90) | COPD 1-pass (mean) | Size | Link |
 |---|---|---|---|---|---|---|

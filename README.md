@@ -56,7 +56,7 @@ All **56 checkpoints** (Tables I–VI) are hosted permanently on pCloud — see 
 - **LapIRN Full-Chest Robustness (18 ckpts, 92 MB):** [Download `.tar.gz`](https://e.pcloud.link/publink/show?code=XZxos57ZGvYoRYG44rHAF7QtmzOudXG8SQi0YpU47P3ExEV9Toau)
 - **TransMorph Standardized Lung-ROI (12 ckpts, 498 MB):** [Download `.tar.gz`](https://e.pcloud.link/publink/show?code=XZwos57ZQnV7ntb3OKJk8Jn34B1BHkTS9YQ36rRBBFnpzXVOXVay)
 - **TransMorph Full-Chest (10 ckpts, 415 MB):** [Download `.tar.gz`](https://e.pcloud.link/publink/show?code=XZKos57Zv0PHHNAJvPVIaaQyrkEybfwPGLDbnoWzf6k8H9GdLf9F)
-- **Quick single-file hero weights:** [`lapirn_lung_roi_sup_ab.pt`](https://e.pcloud.link/publink/show?code=XZlos57Z68mUNMw8PbfnX3Ct9JHQpflS7iMX7bnMFL56GH6YX5S4) (3.6 MB) · [`lapirn_lung_roi_sup_dynagan.pt`](https://e.pcloud.link/publink/show?code=XZdos57ZKpPFmNfVyO032L6TufvzlY1XdRTB3zkQVfxz1VJfcbbX) (3.6 MB)
+- **Primary single-file checkpoints:** [`lapirn_lung_roi_sup_ab.pt`](https://e.pcloud.link/publink/show?code=XZlos57Z68mUNMw8PbfnX3Ct9JHQpflS7iMX7bnMFL56GH6YX5S4) (3.6 MB) · [`lapirn_lung_roi_sup_dynagan.pt`](https://e.pcloud.link/publink/show?code=XZdos57ZKpPFmNfVyO032L6TufvzlY1XdRTB3zkQVfxz1VJfcbbX) (3.6 MB)
 
 ---
 

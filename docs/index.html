@@ -44,7 +44,7 @@
     <div class="cta-row">
       <a class="btn btn-primary" href="https://github.com/vhxjaouen/AugmentedRegistration">GitHub Code</a>
       <a class="btn btn-teal" href="https://e.pcloud.link/publink/show?code=kZ5os57Z4eNVo3CUnzm9iJDQCrNcRbWhzr2G4IWFjRMaCejmdec5">Trained Weights (pCloud, 56 Models)</a>
-      <a class="btn" href="#results">Interactive Results</a>
+      <a class="btn" href="#results">Results</a>
       <a class="btn" href="#bibtex">BibTeX</a>
     </div>
 
@@ -91,8 +91,8 @@
         <p><strong>Mechanism A</strong> scales teacher fields (&alpha;&nbsp;&isin;&nbsp;{1.5,&nbsp;2.0}, reaching ~38&nbsp;mm) and warps the moving image directly. <strong>Mechanism B</strong> uses pretrained DynaGAN to sample patient-specific respiratory fields from a static CT (3.0&nbsp;mm body mean, 13.7&nbsp;mm p95, 28&nbsp;mm basal peak). Both are also combined in a natural union (<strong>A+B</strong>).</p>
       </div>
       <div class="card">
-        <h3>3. Strict Causal Controls</h3>
-        <p>Every augmentation arm is tested against real-only continuation, <strong>uniform random B-splines</strong> (matched per case in body-mean amplitude), and <strong>basal-weighted random B-splines</strong> (matched per case in both body-mean 3.39&nbsp;mm and 95th percentile 15.12&nbsp;mm at the diaphragm).</p>
+        <h3>3. Non-Generative and Continuation Controls</h3>
+        <p>Every augmentation arm is compared against real-only continuation, <strong>uniform random B-splines</strong> (matched per case in body-mean amplitude), and <strong>basal-weighted random B-splines</strong> (matched per case in both body-mean 3.39&nbsp;mm and 95th percentile 15.12&nbsp;mm at the diaphragm).</p>
       </div>
     </div>
 
@@ -274,14 +274,14 @@
 
 <section id="boundaries" class="alt">
   <div class="container">
-    <h2>Amplitude Compatibility &amp; Honest Boundaries</h2>
+    <h2>Amplitude Compatibility and Generalization Boundaries</h2>
     <div class="grid-2">
       <figure style="margin:0;">
         <img src="assets/fig_copd.png" alt="Per-case mean TRE on DIR-Lab COPD" />
         <figcaption><strong>Fig. 5. Per-case mean TRE on DIR-Lab COPD.</strong> Supervised + A+B reaches 2.99&nbsp;mm on case 3 (12.6&nbsp;mm initial motion) and lowers error on 9/10 patients, while six severe emphysema cases (&gt;21&nbsp;mm initial motion) remain at 13.1&ndash;16.6&nbsp;mm.</figcaption>
       </figure>
       <div class="card" style="display:flex;flex-direction:column;justify-content:center;">
-        <h3>What Works &mdash; and Where Zero-Shot Stops</h3>
+        <h3>Operating Regimes and Empirical Boundaries</h3>
         <p><strong>Moderate respiratory motion (DIR-Lab 4DCT):</strong> Nine of ten patients reach <strong>1.13&ndash;2.42&nbsp;mm</strong> mean TRE under three-pass composition (&lt;1&nbsp;s, &lt;0.05% lung folding), while extreme outlier case 8 (14.99&nbsp;mm initial motion) remains at 5.97&nbsp;mm.</p>
         <p><strong>Extreme breath-hold shift (DIR-Lab COPD):</strong> Native breath-hold excursions average 23.4&nbsp;mm, far outside the pretrained generator's envelope (which saturates beyond <em>a</em>&nbsp;&approx;&nbsp;5&nbsp;mm). Amplitude extrapolation and combined pools bring the largest supervised reductions (14.68&nbsp;&rarr;&nbsp;11.78&nbsp;mm), yet standalone zero-shot accuracy remains outside clinical radiotherapy tolerance without pre-alignment or calibrated large-amplitude generative synthesis.</p>
       </div>
@@ -297,7 +297,7 @@
 <section id="weights">
   <div class="container">
     <h2>Trained Weights (Permanent pCloud Hosting)</h2>
-    <p>All <strong>56 trained checkpoints</strong> underlying Tables I&ndash;VI are publicly hosted on pCloud with verified SHA-256 checksums (<a href="https://e.pcloud.link/publink/show?code=kZ5os57Z4eNVo3CUnzm9iJDQCrNcRbWhzr2G4IWFjRMaCejmdec5">browse full folder</a> &middot; <a href="https://e.pcloud.link/publink/show?code=XZqos57ZSCjVpPmPdOFKCtNLdjT6pHGygJ7SpMHn5UgDlKHuxNN7">SHA256SUMS.txt</a>).</p>
+    <p>All <strong>56 trained checkpoints</strong> underlying Tables I&ndash;VI are publicly hosted on pCloud with verified SHA-256 checksums (<a href="https://e.pcloud.link/publink/show?code=kZ5os57Z4eNVo3CUnzm9iJDQCrNcRbWhzr2G4IWFjRMaCejmdec5">complete directory</a> &middot; <a href="https://e.pcloud.link/publink/show?code=XZqos57ZSCjVpPmPdOFKCtNLdjT6pHGygJ7SpMHn5UgDlKHuxNN7">SHA256SUMS.txt</a>).</p>
 
     <div class="table-wrap">
       <table>
@@ -313,14 +313,14 @@
         <tbody>
           <tr class="highlight">
             <td><code>lapirn_lung_roi_sup_ab.pt</code></td>
-            <td>Hero model: LapIRN Lung-ROI Supervised + A+B (2.13 mm 4DCT, 11.78 mm COPD)</td>
+            <td>LapIRN Lung-ROI, Supervised + A+B (2.13 mm 4DCT, 11.78 mm COPD)</td>
             <td>1</td>
             <td>3.6 MB</td>
             <td><a class="dl-badge" href="https://e.pcloud.link/publink/show?code=XZlos57Z68mUNMw8PbfnX3Ct9JHQpflS7iMX7bnMFL56GH6YX5S4">pCloud</a></td>
           </tr>
           <tr class="highlight">
             <td><code>lapirn_lung_roi_sup_dynagan.pt</code></td>
-            <td>Hero model: LapIRN Lung-ROI Supervised + DynaGAN (2.17 mm 4DCT)</td>
+            <td>LapIRN Lung-ROI, Supervised + B / DynaGAN (2.17 mm 4DCT)</td>
             <td>1</td>
             <td>3.6 MB</td>
             <td><a class="dl-badge" href="https://e.pcloud.link/publink/show?code=XZdos57ZKpPFmNfVyO032L6TufvzlY1XdRTB3zkQVfxz1VJfcbbX">pCloud</a></td>
