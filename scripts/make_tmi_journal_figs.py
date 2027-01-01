@@ -52,8 +52,8 @@ def boot_ci(vals: np.ndarray, n_boot: int = 10000, seed: int = 0):
 def make_fig_strata():
     bins = [(0, 5, "0–5"), (5, 10, "5–10"), (10, 15, "10–15"), (15, 20, "15–20"), (20, 30, "20–30")]
     series = [
-        ("lbb_lapirn_unsup_base", "Unsupervised", "#C0392B", "o", "-"),
-        ("lbb_lap_uns_dg", "Unsupervised + B (DynaGAN)", "#E67E22", "s", "--"),
+        ("lbb_lapirn_unsup_w5_base", "Unsupervised", "#C0392B", "o", "-"),
+        ("lbb_lap_uns_w5_ab", "Unsupervised + A+B", "#E67E22", "s", "--"),
         ("lbb_lapirn_sup_base", "Supervised", "#5DADE2", "o", "-"),
         ("lbb_lap_sup_bs", "Supervised + random", "#95A5A6", "^", ":"),
         ("lbb_lap_sup_bsb", "Supervised + basal random", "#7F8C8D", "v", ":"),
@@ -95,8 +95,8 @@ def make_fig_strata():
 
     # Panel (b): Cranio-caudal lung-zone thirds (mean TRE, 3-pass)
     zone_arms = [
-        ("lbb_lapirn_unsup_base", "Unsup", "#C0392B"),
-        ("lbb_lap_uns_dg", "Unsup+B", "#E67E22"),
+        ("lbb_lapirn_unsup_w5_base", "Unsup", "#C0392B"),
+        ("lbb_lap_uns_w5_ab", "Unsup+A+B", "#E67E22"),
         ("lbb_lapirn_sup_base", "Sup", "#5DADE2"),
         ("lbb_lap_sup_bsb", "Sup+basal", "#7F8C8D"),
         ("lbb_lap_sup_dg", "Sup+B", "#2471A3"),
@@ -133,7 +133,7 @@ def make_fig_strata():
 def make_fig_copd():
     cases = [f"copd{i}" for i in range(1, 11)]
     arms = [
-        ("lbb_lapirn_unsup_base", "Unsupervised", "#C0392B", "o", "--"),
+        ("lbb_lapirn_unsup_w5_base", "Unsupervised", "#C0392B", "o", "--"),
         ("lbb_lapirn_sup_base", "Supervised", "#5DADE2", "o", "-"),
         ("lbb_lap_sup_amp", "Supervised + A", "#1F8A70", "^", "-"),
         ("lbb_lap_sup_dg", "Supervised + B", "#2471A3", "s", "--"),
@@ -177,7 +177,7 @@ def make_fig_crossarch():
 
     panels = [
         (ax1, "(a) LapIRN (3-level CNN pyramid, 4DCT 1-pass)",
-         ["lbb_lapirn_unsup_base", "lbb_lap_uns_bs", "lbb_lap_uns_amp", "lbb_lap_uns_dg", "lbb_lap_uns_ab"],
+         ["lbb_lapirn_unsup_w5_base", "lbb_lap_uns_w5_rand", "lbb_lap_uns_w5_amp", "lbb_lap_uns_w5_dg", "lbb_lap_uns_w5_ab"],
          ["lbb_lapirn_sup_base", "lbb_lap_sup_bs", "lbb_lap_sup_amp", "lbb_lap_sup_dg", "lbb_lap_sup_ab"]),
         (ax2, "(b) TransMorph (3D Swin-Transformer, 4DCT 1-pass)",
          ["lbb_transmorph_unsup_base", "lbb_tm_uns_bs", "lbb_tm_uns_amp", "lbb_tm_uns_dg", "lbb_tm_uns_ab"],

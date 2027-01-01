@@ -24,7 +24,7 @@ All **56 trained checkpoints** underlying Tables I–VI of the paper are hosted 
 ## Integrity Verification (`SHA256SUMS.txt`)
 
 ```text
-1188acc23a56e1fe23860d156a6fbd5c7bd5589149673c2033c6eac5a0af5628  lapirn_lung_roi_weights.tar.gz
+9f4b63bb12f1d8cb50d4be92f9dfb4d7b26c93a910a054bc92293ff6d5e4c0a3  lapirn_lung_roi_weights.tar.gz
 35e8056709169fca5d95d8a5f2c2e5e97d8b4f1ef8d9cd2222f08c45f3098fa7  lapirn_full_chest_weights.tar.gz
 d7cbb8ca78d343853cf376ff25facd8030604512291641b640f966e57b216b51  transmorph_lung_roi_weights.tar.gz
 40a7fbba6f0f58c80c1e8327bbf61efc94f31ec7204e491837c039859b7a1bb1  transmorph_full_chest_weights.tar.gz
